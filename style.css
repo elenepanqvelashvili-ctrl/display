@@ -1,0 +1,41 @@
+body{
+   background-color: hsl(210, 46%, 95%);
+   height: 100vh;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+}
+
+.container{
+    width: 700px;
+    display: flex;
+    display: flex;
+    background-color: white;
+  border-radius: 25px;
+}
+.photo2{
+   width: 35px;
+   height: 35px;
+   border-radius: 50%;
+  
+}
+.photo1{
+    height: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+h1{
+    font-size: large;
+}
+.second{
+    margin-left: 20px;
+}
+span{
+    font-size: small;
+}
+h2{
+    font-size: smaller;
+}
+.meore{
+    display: flex;
+}
